@@ -36,13 +36,7 @@ export type Series =
 
 /** Available sort orders for the model grid. Format: field-direction. */
 export type SortOption =
-  | "name-asc"
-  | "name-desc"
-  | "price-asc"
-  | "price-desc"
-  | "score-desc"
-  | "weight-asc"
-  | "screen-desc";
+  "name-asc" | "name-desc" | "price-asc" | "price-desc" | "score-desc" | "weight-asc" | "screen-desc";
 
 /** CPU specification from PSREF. Clocks in GHz, TDP in watts. */
 export interface Processor {
@@ -403,12 +397,7 @@ export interface HardwareGuideEntry {
 
 /** Attribution source for per-model benchmark data. */
 export type BenchmarkSource =
-  | "notebookcheck"
-  | "geekbench"
-  | "tomshardware"
-  | "jarrodtech"
-  | "justjoshtech"
-  | "community";
+  "notebookcheck" | "geekbench" | "tomshardware" | "jarrodtech" | "justjoshtech" | "community";
 
 /**
  * Per-model chassis benchmark data from reviews and community measurements.
