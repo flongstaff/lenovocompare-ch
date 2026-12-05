@@ -49,6 +49,8 @@ yarn-error.log*
 # Internal planning (GSD artifacts, session plans, audit docs)
 .planning/
 docs/plans/
+plans/
+.observer.lock
 
 # Internal working docs
 AGENTS.md
