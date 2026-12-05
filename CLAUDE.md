@@ -139,3 +139,17 @@ Exa is a paid API. **Always try free alternatives first**, only escalate to Exa 
 - `design/signal-precision.md` — "Signal Precision" design philosophy (industrial measurement aesthetic)
 - `design/signal-precision.pdf` — Visual canvas expression of the philosophy
 - `design/generate-canvas.py` — Python/reportlab script to regenerate the canvas
+
+## Agent skills
+
+### Issue tracker
+
+Issues live in this repo's GitHub Issues (via `gh`). See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Default five-role vocabulary (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`). See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: `GLOSSARY.md` + `docs/adr/` at repo root. See `docs/agents/domain.md`.
