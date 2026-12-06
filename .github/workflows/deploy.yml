@@ -66,6 +66,7 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           workingDirectory: workers
+          wranglerVersion: "4.171.0"
           command: d1 migrations apply lenovocompare-prices --remote --yes
 
       - name: Deploy Workers
@@ -74,3 +75,4 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           workingDirectory: workers
+          wranglerVersion: "4.171.0"
